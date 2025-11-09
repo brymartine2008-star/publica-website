@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pública - Agencia Publicitaria</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #FFF8E7;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: linear-gradient(90deg, #FFD54F, #FFA726, #4FC3F7);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 1.8rem;
+            font-weight: bold;
+            border-bottom: 6px solid #FFB300;
+        }
+        .logo {
+            display: block;
+            margin: 20px auto;
+            width: 200px;
+        }
+        section {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #FFA000;
+            text-align: center;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 500px;
+            margin: 20px auto;
+            background: #FFF3E0;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        input, textarea {
+            padding: 10px;
+            border: 1px solid #CCC;
+            border-radius: 6px;
+            font-size: 1rem;
+        }
+        button {
+            background-color: #FFA726;
+            border: none;
+            padding: 12px;
+            border-radius: 6px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: #FB8C00;
+        }
+        footer {
+            background-color: #4FC3F7;
+            text-align: center;
+            padding: 15px;
+            color: white;
+        }
+        a {
+            color: #0277BD;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="logo.jpg" alt="Logo Pública" class="logo">
+        <h1>Pública Agencia Publicitaria</h1>
+        <p>Dirigida por Joel Martinez y Jefferson Martinez</p>
+    </header>
+
+    <section>
+        <h2>Producción Audiovisual</h2>
+        <p>En Pública, creamos contenido visual y sonoro que conecta marcas con audiencias. Desde spots publicitarios hasta videos institucionales, nuestra pasión es dar vida a tus ideas.</p>
+    </section>
+
+    <section>
+        <h2>Contáctanos</h2>
+        <form action="https://formsubmit.co/bryanjoel009@gmail.com" method="POST">
+            <input type="text" name="nombre" placeholder="Tu nombre" required>
+            <input type="email" name="email" placeholder="Tu correo electrónico" required>
+            <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje" required></textarea>
+            <button type="submit">Enviar mensaje</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Síguenos en <a href="https://www.instagram.com/publica_gt?igsh=MWU3ZjBwcHloZ3A3dg==" target="_blank">Instagram</a></p>
+        <p>© 2025 Pública - Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
